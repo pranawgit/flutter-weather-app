@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "741623022255",
+    "firebase_url": "https://myfarm-c7-default-rtdb.firebaseio.com",
+    "project_id": "myfarm-c7",
+    "storage_bucket": "myfarm-c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741623022255:android:4f452d9f8142a95ecd8a5a",
+        "android_client_info": {
+          "package_name": "com.example.firebase_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3vxpz2NU5mSllj-34QkfD5ajfNYivVH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741623022255:android:87132eeb95f860e1cd8a5a",
+        "android_client_info": {
+          "package_name": "com.example.firebase_webtest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3vxpz2NU5mSllj-34QkfD5ajfNYivVH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:741623022255:android:fb50b5b80db53781cd8a5a",
+        "android_client_info": {
+          "package_name": "com.example.iot_hackfest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3vxpz2NU5mSllj-34QkfD5ajfNYivVH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
