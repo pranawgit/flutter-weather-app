@@ -10,6 +10,8 @@ dependencies:
   flutter:
     sdk: flutter
   firebase_core: ^2.24.0
+  http: ^1.6.0
+  get: ^4.7.3
   
 dev_dependencies:
   flutter_test:
